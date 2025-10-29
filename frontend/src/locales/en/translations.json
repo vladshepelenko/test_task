@@ -1,0 +1,12 @@
+{
+  "people": "People",
+  "tableView": "Table View",
+  "boardView": "Board View",
+  "add": "Add",
+  "companyName": "Company Name",
+  "search": "Search",
+  "cantAssignMoreLeadersMessage": "Cannot assign more than 1 leader",
+  "roleUpdatedMessage": "Role updated!",
+  "failedToUpdateRoleMessage": "Error updating role!",
+  "failedToFetchUsersMessage": "Failed to fetch users"
+}

@@ -1,0 +1,12 @@
+{
+  "people": "Люди",
+  "tableView": "Таблиця",
+  "boardView": "Дошка",
+  "add": "Додати",
+  "companyName": "Назва компанії",
+  "search": "Пошук",
+  "cantAssignMoreLeadersMessage": "Неможливо призначити більше одного лідера",
+  "roleUpdatedMessage": "Роль оновлено!",
+  "failedToUpdateRoleMessage": "Помилка оновлення ролі",
+  "failedToFetchUsersMessage": "Неможливо отримати список людей"
+}
